@@ -1,0 +1,110 @@
+# absorbed-registry.yaml — thesis-writing-ops 能力吸收登记表
+# 生成: 2026-12-02（能力资产对等审计轮）。行号基于 SKILL.md 当前版（299 行；
+#   初版注误记 286 行，2026-12-02 盲审更正。行号会随编辑漂移，引用以节名+关键词为准）。
+# 规则: 每条吸收 = 来源 + 位置 + 形态（方法论条文 / 可执行资产 / 触发指路）。
+# parity-audit（2026-12-02）回报后补 nature-writing / nature-polishing 的
+# 「可执行资产」行与缺失项；此后每次吸收必须在此追加一行，否则不算完成。
+
+registry:
+  - source: 前身写作规程（内部，已弃用）
+    date: 2026-11-25
+    form: 拆解吸收（写作口径整编）
+    at: SKILL.md:4,16,252-254
+    disposition: 本 skill 为其继任，原 skill 弃用
+  - source: nature-writing (WorkBuddy v1.5.0)
+    form: 方法论条文 + 可执行资产（2026-12-02 批次2 整体拷入）
+    at: SKILL.md:5,17,26,63-68（路由表英文行；行号随编辑漂移，节锚=路由协议表 lang=en 各行）; references/en-mode.md
+    asset_files:
+      - references/en-fragments/（22 文件，journal×5×paper_type×5×section×8×task×2）
+      - references/en-intro.md / en-method.md（introduction 421 行 L1-L7+Example Bank / method 214 行）
+      - references/en-examples/（29 文件例库）
+      - templates/submission/（.tex ×4：cover-letter/title-page/highlights/declarations）
+      - references/submission-package.md（投稿包 203 行，en-mode.md 第四节已改指本地）
+      - references/en-tests/（scoped-drafting fixtures）
+    disposition: 能力资产已对等；parity-audit 2026-12-02 判定中文主链路无降级风险，
+      停用 nature-writing：2026-12-02 用户确认已执行（SKILL.md frontmatter
+      disable-model-invocation: true + user-invocable: false；可恢复）
+  - source: nature-shared (WorkBuddy v1.5.0)
+    form: 方法论条文（术语 ledger）
+    at: SKILL.md:17,90
+    asset_files: []
+    note: 源文件 ~/workbuddy/skills/nature-shared/core/terminology-ledger.md；
+      DSH 镜像 ~/.dsh/skills/nature-shared/core/（2026-12-02 core-only 修复）
+  - source: nature-polishing (WorkBuddy v6.6.0)
+    form: 方法论条文 + 可执行资产（2026-12-02 批次2 整体拷入）
+    at: SKILL.md:18,62（中文润色）+ 路由表英文行
+    asset_files:
+      - references/polish.md（中文润色，先前已本地化）
+      - references/en-guardrails.md（英文机械红线表，拷自 style-guardrails.md）
+      - references/en-style/（句式五篇：phrasebank-playbook 175 行 / section-moves 252 行 /
+        published-article-patterns 126 行 / nat-comms-2025-diction / writing-strategy）
+      - references/latex-layout.md（LaTeX 排版修整 211 行）
+    disposition: 能力资产已对等；parity-audit 2026-12-02 判定中文主链路无降级风险，
+      停用 nature-polishing：2026-12-02 用户确认已执行（frontmatter 双开关；可恢复）
+  - source: nature-ref-verifier
+    form: 触发协议（引用指路，不复制内容）
+    at: SKILL.md:19,198-208
+    disposition: 2026-12-02 起已装为 DSH 本地 skill；SKILL.md:200-201 指路已改直连，
+      WorkBuddy 原版仅作后备
+  - source: nature-reviewer / nature-paper-card
+    form: 触发指路（审稿回复 / 模拟审稿 / 统计审查 / 深读文献）
+    at: SKILL.md:63
+    disposition: 指路原 skill；2026-12-02 已在 absorbed 元数据补记（SKILL.md:20）
+  - source: anti-defensive-writing / academic-humanizer（外部方法论，未装）
+    form: 方法论条文（防御性写作 / AI 痕迹清单，中文语境重写）
+    at: SKILL.md frontmatter :7 + §4.2「防御性写作」+ §4.3「AI 痕迹清单」（节锚；:133,:149）
+    disposition: 思路内化进正文条款，无外部依赖
+  - source: nature-downloader / nature-literature-pipeline / nature-paper-to-patent / nature-paper-trans
+    form: 分工表指路（不吸收，独立触发）
+    at: SKILL.md:264-269
+    disposition: 保留 WorkBuddy 侧触发；四者无 nature-shared 断链问题（SKILL.md:269）
+  # ---- 2026-12-02 第二阶段（goal-85cd7310）：市场 + GitHub 高星调研后资产级吸收 ----
+  - source: Haojae/scipilot-writing-skill (GitHub ≈244★, MIT)
+    date: 2026-12-02
+    form: 可执行资产整包（AI 痕迹 lint 验收器 + 写作工作流 + 例文）
+    at: absorbed/scipilot/（整包 12 文件，git tracked 口径）；scripts/writing_lint.py 11 类判据与
+      check_writing.py 6 类判据互补，lint_report.json PASS/WARN/FAIL 可接 docx 链
+    asset_files:
+      - absorbed/scipilot/scripts/{writing_lint.py 22827B, text_stats.py, latex_clean.py, docx_text.py}
+      - absorbed/scipilot/references/{workflow.md, de_ai_humanize.md, journal_styles.md, prompt_library.md, cover_letter_and_rebuttal.md}
+      - absorbed/scipilot/examples/{demo_before.tex, demo_after.tex} + LICENSE (MIT)
+    usage: 定稿前跑 writing_lint.py 作第二道 AI 痕迹闸门（与 check_writing.py 并列）；
+      journal_styles.md 作目标期刊风格参照
+  - source: momo2young/humanize-academic-writing (GitHub ★35, MIT)
+    date: 2026-12-02
+    form: 可执行资产（AI 检测器 + 文本分析器 + 中文重写原则）
+    at: absorbed/humanize/
+    asset_files:
+      - absorbed/humanize/scripts/{ai_detector.py 18412B, text_analyzer.py 16787B}
+      - absorbed/humanize/docs/{rewriting-principles_CN.md, social-science-patterns_CN.md, examples_CN.md} + LICENSE (MIT)
+    usage: ai_detector.py 对成稿段落打分定位 AI 高风险句；重写原则并入论证红线执行
+  - source: blader/humanizer (GitHub ★76k+, MIT, v4.0.0)
+    date: 2026-12-02
+    form: 方法论资产（禁用词表 / 句式节奏规则，单文件 SKILL.md 504 行）
+    at: absorbed/humanizer/SKILL.md
+    usage: 英文段落去 AI 腔的规则源；en-guardrails.md 之外的补充红线
+  - source: Master-cai/Research-Paper-Writing-Skills (GitHub ★8.7k+, MIT)
+    date: 2026-12-02
+    form: 可执行资产（英文章节写作 references + 26 例文全树）
+    at: absorbed/master-cai/（40 文件）
+    asset_files:
+      - absorbed/master-cai/research-paper-writing/references/{introduction.md 15015B, method.md, abstract.md, conclusion.md, experiments.md, paper-review.md, related-work.md, does-my-writing-flow-source.md}
+      - absorbed/master-cai/research-paper-writing/references/examples/（introduction 13 文 / method 9 文 / abstract 3 模板 + index 等 4 篇导读）
+      - absorbed/master-cai/LICENSE (MIT, 2026-12-02 盲审后补拷自上游)
+    usage: en-intro.md / en-method.md 之外的英文范例库；写英文节前按章取例
+  # ---- 2026-12-12 月度巡检②：nature 停用镜像 vs WorkBuddy 上游对比（停用注承诺兑现） ----
+  - source: nature-writing / nature-polishing / nature-shared 停用镜像巡检（2026-12-12）
+    date: 2026-12-12
+    form: 巡检记录（不新增吸收；兑现停用注「随月度巡检对比上游」承诺）
+    at: 本机工具目录；对比对 = ~/workbuddy/skills/{nature-writing,nature-polishing,nature-shared}
+    result:
+      - nature-writing: 上游 77 文 = DSH 镜像 77 文；manifest.yaml v1.5.0 两侧一致；README/README_EN
+        逐字节等值；SKILL.md 差异仅为 DSH 侧本地化追加（description 触发词串 + frontmatter
+        disable-model-invocation:true + user-invocable:false + 停用注），上游正文零丢失 → 无欠同步
+      - nature-polishing: 上游 33 文 = DSH 33 文；v6.6.0 一致；README_EN 等值；SKILL.md 差异同为
+        DSH 侧追加 → 无欠同步
+      - nature-shared: 上游 21 文 vs DSH 12 文——差 9 文为刻意 core-only 镜像（本表 :31-32 注），
+        DSH 侧留 README.md + core/ 11 md；core/ 11 文逐字节 diff=0 差异 → 无欠同步
+      - 结论: 停用镜像与上游同步（上游无实质更新），巡检②通过；下次巡检复跑同一对比
+    usage: 后续巡检命令口径 = 文件数对比 + manifest 版本对账 + core/ 逐字节 diff +
+      SKILL.md 差异性质核验（只许 DSH 侧追加，不许上游内容缺失）

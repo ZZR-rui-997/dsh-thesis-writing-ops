@@ -1,0 +1,45 @@
+{
+  "name": "dsh-thesis-writing-ops",
+  "version": "1.0.0",
+  "description": "Chinese thesis writing operations: per-chapter structure rules, terminology ledger, argument red lines, research honesty and a read-only docx build/acceptance checker.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ZZR-rui-997",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZZR-rui-997/dsh-thesis-writing-ops.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZZR-rui-997/dsh-thesis-writing-ops/issues"
+  },
+  "homepage": "https://github.com/ZZR-rui-997/dsh-thesis-writing-ops#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "cordis",
+    "skill",
+    "thesis",
+    "writing",
+    "chinese",
+    "docx",
+    "terminology",
+    "academic-writing"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0",
+    "node": ">=22.0.0"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "icon.png",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY.md",
+    "LICENSE"
+  ]
+}

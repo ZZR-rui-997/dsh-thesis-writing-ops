@@ -1,0 +1,8 @@
+{
+  "_comment": "测试 profile：数值为测试值，不代表任何学校标准；实际使用须换成学校模板数值并标注出处",
+  "margins_cm": {"top": 2.5, "bottom": 2.5, "left": 3.0, "right": 2.5},
+  "margin_tolerance_cm": 0.05,
+  "styles": [
+    {"style_id": "Heading2", "font_east_asia": "黑体", "size_pt": 16.0}
+  ]
+}

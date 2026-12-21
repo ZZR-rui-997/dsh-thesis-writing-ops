@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Thesis writing ops",
+    "description": "Chinese thesis writing operations: per-chapter structure rules, terminology ledger, argument red lines, research honesty and a read-only acceptance checker. Triggers: write chapter / intro / methods / results / discussion / conclusion / terminology ledger / docx build."
+  }
+}

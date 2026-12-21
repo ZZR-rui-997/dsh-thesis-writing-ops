@@ -1,0 +1,26 @@
+{
+  "source": "C:\\Users\\user\\.dsh\\skills\\thesis-writing-ops\\scripts\\tests\\fixtures\\annotated.docx",
+  "comment_part": true,
+  "total": 2,
+  "unique": 2,
+  "rows": [
+    {
+      "id": "1",
+      "author": "导师",
+      "date": "2026-11-20 10:00",
+      "text": "这句要改成被动句式\n并补一句文献支撑",
+      "anchor": "第一段正文，这句话被批注。",
+      "para": 0,
+      "_count": 1
+    },
+    {
+      "id": "2",
+      "author": "盲审",
+      "date": "2026-11-21 09:00",
+      "text": "术语不一致",
+      "anchor": "",
+      "para": -1,
+      "_count": 1
+    }
+  ]
+}
